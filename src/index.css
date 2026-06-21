@@ -427,3 +427,9 @@ nav {
   height: 50px;
   border-radius: 50%;
 }
+.usuario {
+  color: white;
+  font-weight: bold;
+
+  display: block;
+}
